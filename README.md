@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kasparro Frontend Engineering Assignment
 
-## Getting Started
+This project is a frontend implementation for Kasparro, an AI-native SEO & Brand Intelligence platform. It was built as a response to the master build prompt provided.
 
-First, run the development server:
+## Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Framework**: Next.js (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: shadcn/ui
+- **State Management**: Zustand
+- **Animation**: Framer Motion (to be implemented)
+
+## Folder Structure
+
+The folder structure is designed for clarity and separation of concerns, closely following the recommended structure in the prompt.
+
+```
+src/
+├── app/
+│   ├── (public)/               # Publicly accessible marketing pages
+│   │   ├── about/
+│   │   ├── platform/
+│   │   └── page.tsx            # Home page
+│   ├── app/                    # Authenticated application shell
+│   │   ├── architecture/
+│   │   ├── audit/
+│   │   └── dashboard/
+│   └── layout.tsx              # Root layout
+├── components/
+│   ├── features/               # Feature-specific components
+│   ├── layout/                 # Layout components (Header, Footer, Sidebar)
+│   └── ui/                     # UI primitives from shadcn/ui
+├── data/
+│   ├── audit-modules.json      # Mock data for audit modules
+│   └── brands.json             # Mock data for brands
+├── stores/
+│   ├── auditStore.ts           # Zustand store for audit state
+│   └── brandStore.ts           # Zustand store for brand state
+└── types/
+    ├── audit.ts                # TypeScript interface for audit modules
+    └── brand.ts                # TypeScript interface for brands
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Architectural Decisions
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- **App Router**: The Next.js App Router was used to create a clear separation between public-facing pages and the authenticated application. The `(public)` and `app` route groups provide a clean structure for this.
+- **Component-Based Architecture**: The application is built with a modular, component-based architecture. Components are separated into `layout`, `features`, and `ui` folders to ensure reusability and maintainability.
+- **Data-Driven UI**: All content in the product dashboard is driven by structured mock JSON data. This ensures that the UI is a reflection of the data and not hard-coded, which is a critical requirement of the prompt.
+- **State Management**: Zustand was chosen for global state management due to its simplicity and minimal boilerplate. It is used to manage the selected brand and the selected audit module.
+- **Styling**: Tailwind CSS is used for styling, with shadcn/ui providing a set of accessible and customizable UI primitives.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tradeoffs Made
 
-## Learn More
+- **No Backend**: The entire application is frontend-only and relies on mocked JSON data. This was a strict requirement of the prompt.
+- **No Authentication**: The authenticated shell at `/app` does not have a real authentication mechanism. It is assumed that the user is already logged in.
+- **Minimal Animation**: While Framer Motion is included in the dependencies, animations have not been implemented yet. The focus was on clarity and correctness over visual polish, as per the prompt's instructions.
+- **Responsive Design**: The application is designed to be responsive, but more work could be done to optimize the experience for all screen sizes.
 
-To learn more about Next.js, take a look at the following resources:
+## Vercel-Ready Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project is ready to be deployed on Vercel. Simply connect your Vercel account to the GitHub repository and follow the deployment instructions.

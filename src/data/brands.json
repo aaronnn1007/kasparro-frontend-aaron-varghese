@@ -1,0 +1,18 @@
+[
+  {
+    "id": "nike",
+    "name": "Nike",
+    "aiVisibilityScore": 85,
+    "trustEEATScore": 92,
+    "nonBrandedKeywordCoverage": 78,
+    "lastAudit": "2025-12-26T10:00:00Z"
+  },
+  {
+    "id": "adidas",
+    "name": "Adidas",
+    "aiVisibilityScore": 82,
+    "trustEEATScore": 89,
+    "nonBrandedKeywordCoverage": 75,
+    "lastAudit": "2025-12-25T14:30:00Z"
+  }
+]

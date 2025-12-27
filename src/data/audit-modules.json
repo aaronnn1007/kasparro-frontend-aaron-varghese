@@ -1,0 +1,99 @@
+[
+  {
+    "id": "1",
+    "name": "AI Discoverability",
+    "score": 85,
+    "insights": [
+      "Strong visibility in AI-driven search results.",
+      "High correlation with top-ranking content."
+    ],
+    "issues": [
+      "Minor gaps in long-tail keyword coverage."
+    ],
+    "recommendations": [
+      "Expand content strategy to target identified long-tail keywords."
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Semantic & Vector Search",
+    "score": 90,
+    "insights": [
+      "Content is well-optimized for semantic search.",
+      "Vector embeddings show strong relevance to core topics."
+    ],
+    "issues": [],
+    "recommendations": [
+      "Continue to produce high-quality, semantically rich content."
+    ]
+  },
+  {
+    "id": "3",
+    "name": "E-E-A-T & Trust Signals",
+    "score": 92,
+    "insights": [
+      "Excellent demonstration of Expertise, Authoritativeness, and Trustworthiness.",
+      "Strong backlink profile from reputable sources."
+    ],
+    "issues": [],
+    "recommendations": [
+      "Maintain and enhance author bios and credentials."
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Content Quality & Depth",
+    "score": 88,
+    "insights": [
+      "Content is comprehensive and well-researched.",
+      "Good use of multimedia to enhance user engagement."
+    ],
+    "issues": [
+      "Some older articles could be updated for freshness."
+    ],
+    "recommendations": [
+      "Implement a content refresh strategy for articles older than 18 months."
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Brand Perception & Narrative",
+    "score": 86,
+    "insights": [
+      "Positive brand sentiment across major platforms.",
+      "Consistent brand narrative in all content."
+    ],
+    "issues": [],
+    "recommendations": [
+      "Monitor brand sentiment continuously and respond to any negative feedback promptly."
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Competitive Landscape",
+    "score": 80,
+    "insights": [
+      "Competitive performance in core areas.",
+      "Opportunities identified in emerging market segments."
+    ],
+    "issues": [
+      "Competitor X is gaining market share in the 'sustainable fashion' niche."
+    ],
+    "recommendations": [
+      "Develop a targeted content campaign for the 'sustainable fashion' niche."
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Technical SEO for AI",
+    "score": 95,
+    "insights": [
+      "Excellent site performance and mobile-friendliness.",
+      "Structured data is implemented correctly."
+    ],
+    "issues": [],
+    "recommendations": [
+      "Ensure all new content includes appropriate structured data."
+    ]
+  }
+]
